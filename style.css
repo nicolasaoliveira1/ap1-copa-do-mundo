@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1f1f1f;
+    color: #E8E8E8;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #EEF0FF;
+}
+h2 {
+    color: #ECECEC;
+}
+
+header{
+    background-color: black;
+    padding: 50px 120px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+nav {
+    display: inline-flex;
+    gap: 15px;
+}
+
+header a {
+    
+    text-decoration: none;
+    color: #ECECEC;
+    background-color: #333438;
+    padding: 12px 20px;
+    border-radius: 20px;
+}
+
+header a:hover {
+    background-color: #48494e;
+}
+
+main {
+    width: 50%;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.classificacao img {
+    width: 24px;
+    height: 24px;
+}
+
+main, h2, h3 {
+    margin-top: 15px;
+}
+
+td {
+    border-top: 0.5px solid rgba(200, 193, 193, 0.24);
+}
+
+th, td {
+    padding: 5px;
+}
+
+th {
+    color: #999DA9;
+}
+
+td {
+    color: #BDC1C6;
+}
+
+.w-30 {
+    width: 30px;
+}
+
+.w-80 {
+    width: 80px;
+}
+
+.w-320 {
+    width: 320px;
+}
+
+.bl-blue {
+    border-left: 3px solid #4285f4;
+}
+
+.bl-orange {
+    border-left: 3px solid #FA7B17;
+}
+
+main h2 {
+    margin-bottom: 40px;
+}
+
+.jogadores img {
+    width: 48px;
+    height: 48px;
+    border-radius: 100%;
+}
+
+.grupo {
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
